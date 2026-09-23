@@ -46,7 +46,7 @@ lurgh compared the schematics and found the RS485 section identical to the Relay
 The MAX13487E does direction control on-chip with a state machine, so it transmits long frames cleanly on a properly biased bus and does not need `uart_rmtx`. If you see CRC errors clustered around your own transmissions, look at wiring, bus loading, or biasing. Two wiring notes from the field:
 
 - These are usually 5V modules. The receiver output (RO) swings to 5V and ESP32 GPIOs are not 5V tolerant: use a divider or level shifter into the ESP RX pin ([#39](https://github.com/nebulous/infinitesp/issues/39), [#15](https://github.com/nebulous/infinitesp/issues/15)).
-- An ESP TX line that sits low (during boot or a misconfiguration) drives the transceiver's input constantly, which keys the bus and drops the thermostat's link to the indoor unit. The thermostat recovering the moment the ESP is powered off is the signature ([#39](https://github.com/nebulous/infinitesp/issues/39)).
+- An ESP TX line that sits low (during boot or a misconfiguration) drives the transceiver's input constantly, which keys the bus and drops the thermostat's link to the indoor unit. If the thermostat recovers as soon as the ESP is powered off, suspect this failure ([#39](https://github.com/nebulous/infinitesp/issues/39)).
 
 ### Manual-direction modules (MAX485 class)
 
