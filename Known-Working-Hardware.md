@@ -13,7 +13,7 @@ InfinitESP is hardware-agnostic: it needs a `uart::UARTComponent` at 38400 baud 
 | Board | Status | Direction control | Reported in |
 |---|---|---|---|
 | [Waveshare ESP32-S3-Relay-6CH](https://www.waveshare.com/esp32-s3-relay-6ch.htm) ([Amazon](https://amzn.to/4mX6tLp)) | ✅ reference board | auto (SP485EEN, RC one-shot) | author's install, [WidnerM](https://github.com/nebulous/infinitude/discussions/232) (SAM emulation, 4 zones) |
-| [Waveshare ESP32-S3-Relay-1CH](https://www.waveshare.com/esp32-s3-relay-1ch.htm) ([Amazon](https://www.amazon.com/dp/B0H83FXJLP?tag=sbec-20)) | ✅ | manual, DE on GPIO21 | [lurgh](https://github.com/nebulous/infinitesp/issues/34), [64kbyte](https://github.com/nebulous/infinitesp/issues/17) |
+| [Waveshare ESP32-S3-Relay-1CH](https://www.waveshare.com/esp32-s3-relay-1ch.htm) ([Amazon](https://link.amazon/B0cQHXYjp)) | ✅ | manual, DE on GPIO21 | [lurgh](https://github.com/nebulous/infinitesp/issues/34), [64kbyte](https://github.com/nebulous/infinitesp/issues/17) |
 | [Waveshare ESP32-S3-RS485-CAN(-U)](https://www.waveshare.com/esp32-s3-rs485-can-u.htm) | ❓ | same RS485 circuit as Relay-1CH | [asked in #34](https://github.com/nebulous/infinitesp/issues/34), attempted in [#17](https://github.com/nebulous/infinitesp/issues/17) |
 
 ### Waveshare ESP32-S3-Relay-6CH
